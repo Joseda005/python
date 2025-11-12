@@ -22,6 +22,7 @@ while True:
  if continuar.lower() != "s":
     break
  
+ 
 print("\nHistorial de operaciones:")
 with open("historial.txt", "r") as f:
  print(f.read())
