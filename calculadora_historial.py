@@ -14,4 +14,10 @@ else:
 print(f"Resultado: {resultado}")
 
 with open("historial.txt", "a") as f:
-    f.write(f"{a} {op} {b} = {resultado}\n")
+        f.write(f"{a} {op} {b} = {resultado}\n")
+
+while True:
+ # (todo el código anterior)
+ continuar = input("¿Quieres hacer otra operación? (s/n): ")
+ if continuar.lower() != "s":
+    break
